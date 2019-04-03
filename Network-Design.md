@@ -1,3 +1,3 @@
 # Network Page
 
-![Network Layout](CT-0/Network/Network Layout.png       )
+![Network Layout](https://github.com/Sntai20/CT-0/blob/master/Network/Network%20Layout.png)
