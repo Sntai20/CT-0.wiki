@@ -6,12 +6,14 @@
 * Antonio - Security
 * All - Software Dev
 
+
 # Timeline	Milestone
 ## Week 3	Design
 ## Week 4	Build
 ## Week 5	PowerPoint presentation
 ## Week 6	Live Demo presentation Rehearsal
 ## Week 7	
+
 
 # Key Deliverables:
 * Present a live working cloud solution to Microsoft senior managers for project approval using the following:
