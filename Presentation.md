@@ -1,7 +1,7 @@
 Management has asked for a live demonstration of the capabilities that will be available for Azure customers.
 Be ready to talk to your design on security, load balancing, and web service elements. 
 
-* Ø Project is worth 30 points
+# Project is worth 30 points
     *15 pts. Azure virtual datacenter solution
         * Compute, storage, security, network, and management
     * 15 pts. PowerPoint presentation and Live Demo presentation in class showcasing your Azure solution
