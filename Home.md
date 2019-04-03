@@ -4,7 +4,7 @@
 * Troy - Network
 * John - Server/Storage Admin
 * Antonio - Security
-* All - Software Dev
+* All - Software Development
 
 
 # Timeline	Milestone
