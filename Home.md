@@ -10,6 +10,7 @@
 # Timeline	Milestone
 ## Week 3	Design
 ## Week 4	Build
+![Week4](https://github.com/Sntai20/CT-0/blob/master/Week%204.png)
 ## Week 5	PowerPoint presentation
 ## Week 6	Live Demo presentation Rehearsal
 ## Week 7	
